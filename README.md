@@ -1,6 +1,6 @@
 <div align="center">
 
-# Kevin [APELLIDO]
+# Kevin Silva
 
 **Desarrollador de software · Full Stack · Fundador de ChuroTech**
 
