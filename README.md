@@ -26,15 +26,13 @@ Me interesan: **facturación electrónica SIAT**, **arquitectura de backends**, 
 
 ## Tech stack
 
-```text
+
 Lenguajes     Java · TypeScript · Go
 Frameworks    Spring Boot · Angular · Ionic · Node.js
 Datos         PostgreSQL · MySQL
 DevOps        Docker · Linux · Git
 Herramientas  Postman · VS Code · IntelliJ
-```
 
----
 
 ## Proyecto destacado
 
